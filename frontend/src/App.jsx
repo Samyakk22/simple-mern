@@ -6,7 +6,7 @@ function App() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/message")
+      .getaxios.get("http://52.3.197.187:5000/api/message")
       .then((res) => {
         setMsg(res.data.message);
       });
